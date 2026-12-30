@@ -18,9 +18,24 @@ Not API demos. Models, hardware, process, and an evidence chain, put together in
 
 ---
 
-## Two projects
+## Open-source projects
 
-### [AuditX Verifier](https://github.com/Comet815/auditx-verifier) · The Courtroom
+### [AuditX Court](https://github.com/Comet815/auditx-court) · The Courtroom
+
+[![CI](https://github.com/Comet815/auditx-court/actions/workflows/ci.yml/badge.svg)](https://github.com/Comet815/auditx-court/actions/workflows/ci.yml)
+
+**A "small-claims court" for code review: a repository goes in, a verdict comes out.**
+
+It does not hunt for bugs itself — it seats three models from different vendors over the same
+code, has each file findings independently, then cross-examines them block by block. The verdict
+keeps only sustained items, each with file, line numbers, evidence, and reasoning; the whole
+chain can be sealed into a signed ledger and re-checked by an independent verifier.
+Fully calibrated on PyGoat (247 findings → 204 sustained after cross-examination),
+with the process and the failures recorded in the repo.
+
+`Python` `Multi-model adversarial review` `Cross-examination` `Evidence chains`
+
+### [AuditX Verifier](https://github.com/Comet815/auditx-verifier) · The Independent Verifier
 
 [![CI](https://github.com/Comet815/auditx-verifier/actions/workflows/ci.yml/badge.svg)](https://github.com/Comet815/auditx-verifier/actions/workflows/ci.yml)
 
@@ -41,10 +56,27 @@ A client double-clicks one HTML file and the browser re-computes everything loca
 
 ![The Courtroom](docs/auditx.png)
 
-Companion tool **[AuditX OCR Bridge](https://github.com/Comet815/auditx-ocr-bridge)**:
-wires the output of the open-source reviewer [open-code-review](https://github.com/alibaba/open-code-review)
+### [AuditX OCR Bridge](https://github.com/Comet815/auditx-ocr-bridge) · The Review Adapter
+
+[![CI](https://github.com/Comet815/auditx-ocr-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/Comet815/auditx-ocr-bridge/actions/workflows/ci.yml)
+
+Wires the output of the open-source reviewer [open-code-review](https://github.com/alibaba/open-code-review)
 into the same ledger. It fixes three practical problems — line numbers drifting after chunking,
 cross-chunk references misreported as "not imported", and the same defect counted twice.
+All three diff modes (`--commit` / `--from` / `--to`) have been verified against real models in a
+full matrix; the report is filed upstream as
+[issue #2556](https://github.com/alibaba/open-code-review/issues/2556).
+
+`Python` `Code review` `Line-number mapping`
+
+### [Skills](https://github.com/Comet815/skills) · Working Methods and Skills
+
+How the day-to-day work is done, written up as reusable skills: clarifying requirements at the
+intake, verifying live claims, keeping self-checks and independent verification separate, and
+counting every number that goes into a ledger. Nine skills plus a bilingual methodology
+(English / 中文), MIT.
+
+`Agent Skills` `Workflow` `Bilingual`
 
 ### [Hummingbird](https://github.com/Comet815/hummingbird)
 
@@ -60,12 +92,6 @@ Code is not public. The method is.
 `Method` `LLM Pipeline` `Cost Engineering`
 
 Measured: local writer 26.8 tok/s, gate tests 11/11 passed on the first run, cloud cost a few cents per run.
-
----
-
-## In progress
-
-- An independent side-scrolling action platformer (in development — to be added here later)
 
 ---
 

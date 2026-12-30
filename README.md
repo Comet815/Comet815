@@ -18,9 +18,21 @@
 
 ---
 
-## 两个项目
+## 开源项目
 
-### [AuditX Verifier](https://github.com/Comet815/auditx-verifier) · 审查庭
+### [AuditX Court](https://github.com/Comet815/auditx-court) · 审查庭
+
+[![CI](https://github.com/Comet815/auditx-court/actions/workflows/ci.yml/badge.svg)](https://github.com/Comet815/auditx-court/actions/workflows/ci.yml)
+
+**代码审查的「小额法庭」：仓库进去，判决书出来。**
+
+不自己找漏洞——开三席，让三个不同来源的模型对着同一份代码各自出指控，再按块互相质证，
+判决书只收维持项，每条带文件、行号、证据与质证理由；整条链可封存进签名账本，交给独立验证器复核。
+已在 PyGoat 上做过完整校准（247 条指控 → 质证后维持 204 条），过程与失败都记在仓里。
+
+`Python` `多模型对抗审查` `质证` `证据链`
+
+### [AuditX Verifier](https://github.com/Comet815/auditx-verifier) · 独立验证器
 
 [![CI](https://github.com/Comet815/auditx-verifier/actions/workflows/ci.yml/badge.svg)](https://github.com/Comet815/auditx-verifier/actions/workflows/ci.yml)
 
@@ -41,9 +53,23 @@
 
 ![审查庭](docs/auditx.png)
 
-配套小工具 **[AuditX OCR Bridge](https://github.com/Comet815/auditx-ocr-bridge)**：
+### [AuditX OCR Bridge](https://github.com/Comet815/auditx-ocr-bridge) · 审查接入层
+
+[![CI](https://github.com/Comet815/auditx-ocr-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/Comet815/auditx-ocr-bridge/actions/workflows/ci.yml)
+
 把开源代码审查工具 [open-code-review](https://github.com/alibaba/open-code-review) 的输出，
 接进同一条账本。解决三个实际问题——分段后行号错位、跨块引用被当成"未导入"的假报、同一处重复计数。
+diff 三种模式（`--commit` / `--from` / `--to`）已拿真模型全矩阵验过，验证报告提在上游
+[issue #2556](https://github.com/alibaba/open-code-review/issues/2556)。
+
+`Python` `代码审查` `行号映射`
+
+### [Skills](https://github.com/Comet815/skills) · 工作方法与技能
+
+把日常工作里的做法写成可复用的技能：理清需求、核实实时说法、自检与独立验证分开、台账数字要有人数过。
+九个技能 + 一篇双语方法论（中文 / English），MIT。
+
+`Agent Skills` `工作流` `双语`
 
 ### [Hummingbird](https://github.com/Comet815/hummingbird) · 蜂鸟
 
@@ -59,12 +85,6 @@
 `Method` `LLM Pipeline` `Cost Engineering`
 
 实测：本地写手 26.8 tok/s，门禁测试 11/11 一次跑通，云端成本每次几分钱。
-
----
-
-## 在开发
-
-- 独立横版动作平台跳跃游戏（开发中，之后加进主页）
 
 ---
 
