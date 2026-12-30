@@ -35,6 +35,8 @@ with the process and the failures recorded in the repo.
 
 `Python` `Multi-model adversarial review` `Cross-examination` `Evidence chains`
 
+![AuditX Court architecture](docs/arch-court.png)
+
 ### [AuditX Verifier](https://github.com/Comet815/auditx-verifier) · The Independent Verifier
 
 [![CI](https://github.com/Comet815/auditx-verifier/actions/workflows/ci.yml/badge.svg)](https://github.com/Comet815/auditx-verifier/actions/workflows/ci.yml)
@@ -45,6 +47,8 @@ An independent verifier for append-only review ledgers: hash chain + per-event E
 A client double-clicks one HTML file and the browser re-computes everything locally — no network, no Python install.
 
 `Python` `JavaScript` `Cryptography` `Zero dependencies`
+
+![AuditX Verifier architecture](docs/arch-verifier.png)
 
 **[▶ Live demo](https://comet815.github.io/auditx-verifier/)** — open it and verify: green is the original ledger, red is the same ledger with one word changed.
 
@@ -69,6 +73,8 @@ full matrix; the report is filed upstream as
 
 `Python` `Code review` `Line-number mapping`
 
+![AuditX OCR Bridge architecture](docs/arch-bridge.png)
+
 ### [Skills](https://github.com/Comet815/skills) · Working Methods and Skills
 
 How the day-to-day work is done, written up as reusable skills: clarifying requirements at the
@@ -77,6 +83,8 @@ counting every number that goes into a ledger. Nine skills plus a bilingual meth
 (English / 中文), MIT.
 
 `Agent Skills` `Workflow` `Bilingual`
+
+![Skills — how we work](docs/arch-skills.png)
 
 ### [Hummingbird](https://github.com/Comet815/hummingbird)
 
@@ -87,7 +95,7 @@ Code is not public. The method is.
 
 📄 **[Full method → METHOD.md](https://github.com/Comet815/hummingbird/blob/main/METHOD.md)**
 
-![Hummingbird architecture](https://raw.githubusercontent.com/Comet815/hummingbird/main/docs/hummingbird-arch.png)
+![Hummingbird architecture](docs/arch-hummingbird.png)
 
 `Method` `LLM Pipeline` `Cost Engineering`
 

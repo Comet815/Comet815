@@ -32,6 +32,8 @@
 
 `Python` `多模型对抗审查` `质证` `证据链`
 
+![AuditX Court 架构图](docs/arch-court.png)
+
 ### [AuditX Verifier](https://github.com/Comet815/auditx-verifier) · 独立验证器
 
 [![CI](https://github.com/Comet815/auditx-verifier/actions/workflows/ci.yml/badge.svg)](https://github.com/Comet815/auditx-verifier/actions/workflows/ci.yml)
@@ -42,6 +44,8 @@
 客户双击一个 HTML，浏览器本地重算一遍，不联网、不装 Python。
 
 `Python` `JavaScript` `Cryptography` `零依赖`
+
+![AuditX Verifier 架构图](docs/arch-verifier.png)
 
 **[▶ 在线演示](https://comet815.github.io/auditx-verifier/)** —— 点开就能验，绿的是原始账本，红的是被改了一个词的。
 
@@ -64,12 +68,16 @@ diff 三种模式（`--commit` / `--from` / `--to`）已拿真模型全矩阵验
 
 `Python` `代码审查` `行号映射`
 
+![AuditX OCR Bridge 架构图](docs/arch-bridge.png)
+
 ### [Skills](https://github.com/Comet815/skills) · 工作方法与技能
 
 把日常工作里的做法写成可复用的技能：理清需求、核实实时说法、自检与独立验证分开、台账数字要有人数过。
 九个技能 + 一篇双语方法论（中文 / English），MIT。
 
 `Agent Skills` `工作流` `双语`
+
+![Skills 方法图](docs/arch-skills.png)
 
 ### [Hummingbird](https://github.com/Comet815/hummingbird) · 蜂鸟
 
@@ -80,7 +88,7 @@ diff 三种模式（`--commit` / `--from` / `--to`）已拿真模型全矩阵验
 
 📄 **[方法全文 → METHOD.md](https://github.com/Comet815/hummingbird/blob/main/METHOD.md)**
 
-![蜂鸟架构](https://raw.githubusercontent.com/Comet815/hummingbird/main/docs/hummingbird-arch.png)
+![蜂鸟架构](docs/arch-hummingbird.png)
 
 `Method` `LLM Pipeline` `Cost Engineering`
 
